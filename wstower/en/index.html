@@ -30,8 +30,9 @@
 
 <p>This policy explains what information WSTower (the "App") handles and how. The developer is
 YEONGUK KIM (the "Developer"). The App has no sign-up and no login, and does not ask for your name,
-email address or phone number. The Developer runs no server for the App and collects no analytics
-and no crash reports.</p>
+email address or phone number. The Developer runs no server for the App and receives no analytics
+and no crash reports. Some information is nonetheless sent to Google by the advertising SDK, as
+described in section 2.</p>
 
 <h2>1. Information handled</h2>
 
@@ -54,8 +55,10 @@ and no crash reports.</p>
   <li><strong>Advertising</strong>: the App shows banner ads and rewarded ads through Google AdMob.
     To select and measure ads, AdMob may process device information (model, operating system and
     version, language, screen size and similar), an approximate location inferred from your IP
-    address, and the advertising identifier provided by the operating system. The Developer does not
-    receive and does not store this information. See section 2 for details.</li>
+    address, and the advertising identifier provided by the operating system. This also includes
+    <strong>app launches, taps and ads watched</strong>, and <strong>diagnostic information such as
+    crash logs and how long the app took to start</strong>. The Developer does not receive and does
+    not store this information. See section 2 for details.</li>
   <li><strong>In-app purchases</strong>: payments are handled by the App Store on iOS and Google Play
     on Android. The Developer does not receive payment details such as card numbers and keeps no
     purchase records on any server.</li>
@@ -99,7 +102,7 @@ internet while you use the App. Each service also follows its own privacy policy
   <tr>
     <td>Google LLC<br>(Google AdMob)</td>
     <td>Google servers, including the United States</td>
-    <td>Device information, approximate location, advertising identifier</td>
+    <td>Device information, approximate location, advertising identifier, app interactions, diagnostics</td>
     <td>Serving and measuring ads</td>
     <td>Per Google policy</td>
   </tr>
